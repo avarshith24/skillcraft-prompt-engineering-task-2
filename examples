@@ -1,0 +1,43 @@
+Example 1
+
+Input:
+Discussed new website design layout.
+Decided to use blue and white theme.
+Need to finalize homepage by Friday.
+Sarah will prepare mockups.
+Team review scheduled Monday.
+
+Output:
+Website will use blue and white theme.
+Homepage to be finalized by Friday.
+Sarah to create mockups.
+Team review on Monday.
+
+
+Example 2
+
+Input:
+Client feedback received on mobile app.
+Login screen needs better UI.
+Add password reset feature.
+Update due in 2 weeks.
+Rahul to handle API integration.
+
+Output:
+Improve UI for login screen.
+Add password reset functionality.
+Rahul responsible for API integration.
+Update deadline: 2 weeks.
+
+Example 3
+
+Input:
+Marketing campaign ideas brainstormed.
+Focus on Instagram and YouTube ads.
+Need video content by next Tuesday.
+Priya to handle ad design.
+
+Output:
+Campaign to focus on Instagram and YouTube.
+Video content due next Tuesday.
+Priya to design advertisements.
